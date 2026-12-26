@@ -7,13 +7,36 @@
 <div class="layout"><section class="card"><div class="eyebrow">01 / PLANETA TERRA</div><div class="globe-wrap"><canvas id="globe" aria-label="Globo terrestre 3D interativo"></canvas><div class="hint">Arraste para girar • Role para aproximar</div></div><div class="stats"><div class="stat"><small>PAÍSES DISPONÍVEIS</small><b>195*</b></div><div class="stat"><small>SIMULAÇÃO</small><b>Persistente</b></div></div><p class="muted">*A lista inicial é demonstrativa. Catálogo geográfico completo e fronteiras oficiais serão integrados depois.</p></section>
 <aside class="card"><div class="eyebrow">02 / INGRESSO NO MUNDO</div><h2 style="font-size:21px;margin:8px 0">Comece sua história</h2><p class="muted">Escolha seu país, crie seu personagem e inicie uma carreira. Esta versão já inclui atividades, progressão e indicadores econômicos demonstrativos.</p><label for="playerName" class="muted">Nome do seu personagem</label><input id="playerName" class="field" maxlength="28" placeholder="Digite seu nome no jogo" autocomplete="nickname"><label for="career" class="muted">Carreira inicial</label><select id="career" class="field"><option value="military">Militar — começar como recruta</option><option value="civilian">Civil — trabalhar e desenvolver cidades</option><option value="political">Política — participar do governo</option></select><label for="country" class="muted">País de ingresso</label><select id="country" class="field"><option value="">Selecione seu país...</option><option>Brasil</option><option>Estados Unidos</option><option>Canadá</option><option>México</option><option>Argentina</option><option>Chile</option><option>Portugal</option><option>Espanha</option><option>França</option><option>Alemanha</option><option>Reino Unido</option><option>Itália</option><option>Polônia</option><option>Ucrânia</option><option>Rússia</option><option>China</option><option>Japão</option><option>Coreia do Sul</option><option>Índia</option><option>Austrália</option><option>África do Sul</option><option>Egito</option><option>Arábia Saudita</option><option>Turquia</option><option>Indonésia</option></select><button id="join" class="btn">Criar personagem e entrar</button><p id="notice" class="muted" aria-live="polite">Selecione um país para iniciar. Nesta versão, o progresso fica salvo neste navegador.</p>
 <div id="profile" class="hidden section"><div class="eyebrow">03 / SUA IDENTIDADE</div><div class="rank"><span class="medal" id="careerIcon">🎖️</span><div><b id="playerDisplay">Jogador</b><div class="muted"><span id="countryName">País</span> • <span id="careerName">Carreira militar</span></div></div></div><div class="stats"><div class="stat"><small>PATENTE</small><b id="rank">Recruta</b></div><div class="stat"><small>EXPERIÊNCIA</small><b id="xp">0 XP</b></div></div><div class="section muted" style="display:flex;justify-content:space-between"><span>Progresso para próxima patente</span><span id="xpLabel">0 / 100 XP</span></div><div class="progress"><i id="xpBar"></i></div><div class="actions"><button id="training">📋 Treinamento +25 XP</button><button id="service">🤝 Serviço comunitário +15 XP</button><button id="work">🏙️ Trabalho local +20 XP</button><button id="study">📚 Estudar gestão +20 XP</button></div><p id="activity" class="muted" aria-live="polite"></p><div class="section"><div class="eyebrow">MISSÕES DO DIA</div><div class="stat"><b id="missionTitle">Primeiros passos</b><small id="missionText">Complete uma atividade para começar.</small></div></div><button id="leave" class="btn secondary section">Sair deste perfil</button></div></aside></div>
-<section id="countryDashboard" class="card section hidden"><div class="eyebrow">04 / PAINEL NACIONAL — SIMULAÇÃO</div><h2 style="margin:8px 0">Situação do país</h2><p class="muted">Valores ilustrativos do protótipo, ainda não são dados oficiais nem sincronizados entre jogadores.</p><div class="stats"><div class="stat"><small>TESOURO NACIONAL</small><b id="treasury">$ 125 bi</b></div><div class="stat"><small>PIB SIMULADO</small><b id="gdp">$ 2,1 tri</b></div><div class="stat"><small>INFLAÇÃO SIMULADA</small><b id="inflation">4,2%</b></div><div class="stat"><small>PRÓXIMA ELEIÇÃO</small><b id="election">30 dias</b></div></div><div class="actions section"><button id="newsBtn">📰 Ver boletim nacional</button><button id="mapBtn">🌐 Explorar mundo</button></div><p id="nationalNews" class="muted" aria-live="polite">O boletim será atualizado conforme você interagir com a simulação.</p></section><section class="card section"><div class="eyebrow">05 / CONSTRUINDO O MUNDO</div><div class="stats"><div class="stat">🏛️ <b>Governo</b><small>Presidência e ministros</small></div><div class="stat">💹 <b>Economia</b><small>PIB, inflação e orçamento</small></div><div class="stat">🏙️ <b>Cidades 3D</b><small>Infraestrutura e indústria</small></div><div class="stat">🗳️ <b>Eleições</b><small>Mandatos de 30 dias</small></div><div class="stat">🌐 <b>Diplomacia</b><small>Tratados e comércio</small></div><div class="stat">👥 <b>Multiplayer</b><small>Jogadores de vários países</small></div></div></section><footer class="footer">WORLD DOMINION 3D • Protótipo em desenvolvimento • Progresso salvo neste dispositivo • Multiplayer online será conectado em etapa futura</footer></main>
+<section id="countryDashboard" class="card section hidden"><div class="eyebrow">04 / PAINEL NACIONAL — SIMULAÇÃO</div><h2 style="margin:8px 0">Situação do país</h2><p class="muted">Valores ilustrativos do protótipo, ainda não são dados oficiais nem sincronizados entre jogadores.</p><div class="stats"><div class="stat"><small>TESOURO NACIONAL</small><b id="treasury">$ 125 bi</b></div><div class="stat"><small>PIB SIMULADO</small><b id="gdp">$ 2,1 tri</b></div><div class="stat"><small>INFLAÇÃO SIMULADA</small><b id="inflation">4,2%</b></div><div class="stat"><small>PRÓXIMA ELEIÇÃO</small><b id="election">30 dias</b></div></div><div class="actions section"><button id="newsBtn">📰 Ver boletim nacional</button><button id="mapBtn">🌐 Explorar mundo</button></div><p id="nationalNews" class="muted" aria-live="polite">O boletim será atualizado conforme você interagir com a simulação.</p></section>
+<section id="presidentEconomy" class="card section hidden">
+  <div class="eyebrow">06 / GOVERNO — TESOURO E COMPRAS</div>
+  <h2 style="margin:8px 0">Administração nacional</h2>
+  <p class="muted" id="presidentStatus">Carregando situação do governo...</p>
+  <div class="stats">
+    <div class="stat"><small>TESOURO NACIONAL</small><b id="wdTreasury">US$ 1 tri</b></div>
+    <div class="stat"><small>ORÇAMENTO INICIAL</small><b>US$ 1 tri</b></div>
+    <div class="stat"><small>GASTOS DO GOVERNO</small><b id="wdSpent">US$ 0</b></div>
+    <div class="stat"><small>RECEITA NO ÚLTIMO MÊS</small><b id="wdRevenue">US$ 0</b></div>
+  </div>
+  <div id="wdPresidentShop" class="section">
+    <div class="eyebrow">LOJA DO GOVERNO — EXCLUSIVA DO PRESIDENTE</div>
+    <p class="muted">Use o tesouro para desenvolver o país. Cada compra adiciona uma estrutura à economia nacional.</p>
+    <div id="wdShopItems" class="stats"></div>
+    <button id="wdCloseMonth" class="btn section">📊 Fechar mês e arrecadar impostos e produção</button>
+  </div>
+  <div id="wdNotPresident" class="stat hidden">
+    <b>Área presidencial</b>
+    <small>A aba de compras é exclusiva do presidente deste país.</small>
+  </div>
+  <p class="muted" id="wdEconomyLog" aria-live="polite"></p>
+  <p class="muted">Nota do protótipo: esta versão guarda a simulação neste navegador. Presidência compartilhada entre jogadores e transações seguras exigem autenticação e validação no servidor.</p>
+</section><section class="card section"><div class="eyebrow">05 / CONSTRUINDO O MUNDO</div><div class="stats"><div class="stat">🏛️ <b>Governo</b><small>Presidência e ministros</small></div><div class="stat">💹 <b>Economia</b><small>PIB, inflação e orçamento</small></div><div class="stat">🏙️ <b>Cidades 3D</b><small>Infraestrutura e indústria</small></div><div class="stat">🗳️ <b>Eleições</b><small>Mandatos de 30 dias</small></div><div class="stat">🌐 <b>Diplomacia</b><small>Tratados e comércio</small></div><div class="stat">👥 <b>Multiplayer</b><small>Jogadores de vários países</small></div></div></section><footer class="footer">WORLD DOMINION 3D • Protótipo em desenvolvimento • Progresso salvo neste dispositivo • Multiplayer online será conectado em etapa futura</footer></main>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const canvas=document.querySelector('#globe');let renderer,scene,camera,earth,drag=false,px=0,py=0;
 try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(35,1,.1,100);camera.position.z=4.2;scene.add(new THREE.AmbientLight(0xffffff,2));const light=new THREE.DirectionalLight(0xffffff,2.5);light.position.set(4,3,5);scene.add(light);const material=new THREE.MeshStandardMaterial({color:0x9ab6c9,roughness:1});earth=new THREE.Mesh(new THREE.SphereGeometry(1,64,64),material);scene.add(earth);new THREE.TextureLoader().load('https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg',t=>{material.map=t;material.color.set(0xffffff);material.needsUpdate=true});const cloud=new THREE.Mesh(new THREE.SphereGeometry(1.012,48,48),new THREE.MeshBasicMaterial({color:0x65b7ef,transparent:true,opacity:.07,wireframe:true}));scene.add(cloud);function resize(){const r=canvas.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix()}window.addEventListener('resize',resize);resize();canvas.addEventListener('pointerdown',e=>{drag=true;px=e.clientX;py=e.clientY;canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointermove',e=>{if(drag){earth.rotation.y+=(e.clientX-px)*.008;earth.rotation.x+=(e.clientY-py)*.008;px=e.clientX;py=e.clientY}});canvas.addEventListener('wheel',e=>{camera.position.z=Math.max(2.4,Math.min(6,camera.position.z+e.deltaY*.003))},{passive:true});function animate(){requestAnimationFrame(animate);if(!drag)earth.rotation.y+=.0008;cloud.rotation.y+=.0009;renderer.render(scene,camera)}animate()}catch(e){canvas.parentElement.insertAdjacentHTML('beforeend','<p class="muted">WebGL não está disponível neste navegador.</p>')}
 const ranks=[['Recruta',0],['Soldado',100],['Cabo',250],['Sargento',500],['Tenente',850],['Capitão',1300],['Major',1900],['Coronel',2700],['General',3700]];
-let state={country:'',name:'',career:'military',xp:0,actions:0};try{state={...state,...(JSON.parse(localStorage.getItem('wd3-save'))||{})}}catch{}
+let state={country:'',name:'',career:'military',xp:0,actions:0,playerId:''};try{state={...state,...(JSON.parse(localStorage.getItem('wd3-save'))||{})}}catch{}
 const $=id=>document.getElementById(id);
 const careerInfo={military:{name:'Carreira militar',icon:'🎖️',rank:'Recruta'},civilian:{name:'Carreira civil',icon:'🏙️',rank:'Morador'},political:{name:'Carreira política',icon:'🏛️',rank:'Novato'}};
 function render(){const joined=!!state.country;$('profile').classList.toggle('hidden',!joined);$('countryDashboard').classList.toggle('hidden',!joined);if(!joined)return;
@@ -24,13 +47,72 @@ $('xp').textContent=state.xp+' XP';$('xpLabel').textContent=next?(state.xp-rank[
 $('training').textContent=state.career==='military'?'📋 Treinamento +25 XP':'📋 Capacitação +25 XP';$('service').textContent='🤝 Serviço comunitário +15 XP';$('work').textContent='🏙️ Trabalho local +20 XP';$('study').textContent='📚 Estudar gestão +20 XP';
 $('missionTitle').textContent=state.actions>=3?'Missão concluída!':'Missão diária: participe do país';$('missionText').textContent=state.actions>=3?'Você concluiu 3 atividades. Continue evoluindo!':'Atividades concluídas: '+state.actions+' / 3';
 $('election').textContent='Em '+Math.max(0,30-Math.floor(state.actions/3))+' dias (ciclo demonstrativo)';
+renderEconomy();
 }
 function save(){localStorage.setItem('wd3-save',JSON.stringify(state));render()}
-$('join').onclick=()=>{const c=$('country').value,n=$('playerName').value.trim(),career=$('career').value;if(!c){$('notice').textContent='Escolha um país antes de entrar.';return}if(!n){$('notice').textContent='Digite o nome do seu personagem.';return}if(state.country){$('notice').textContent='Você já tem um personagem. Saia do perfil antes de criar outro.';return}state={country:c,name:n,career,xp:0,actions:0};save();$('notice').textContent='Personagem criado! Sua jornada começou.';$('activity').textContent='Bem-vindo ao mundo, '+n+'!';$('nationalNews').textContent='O governo de '+c+' dá as boas-vindas a um novo participante.'};
+$('join').onclick=()=>{const c=$('country').value,n=$('playerName').value.trim(),career=$('career').value;if(!c){$('notice').textContent='Escolha um país antes de entrar.';return}if(!n){$('notice').textContent='Digite o nome do seu personagem.';return}if(state.country){$('notice').textContent='Você já tem um personagem. Saia do perfil antes de criar outro.';return}state={country:c,name:n,career,xp:0,actions:0,playerId:(globalThis.crypto?.randomUUID?.()||('player-'+Date.now()+'-'+Math.random().toString(36).slice(2)))};ensureCountryLedger(c);save();$('notice').textContent='Personagem criado! Sua jornada começou.';$('activity').textContent='Bem-vindo ao mundo, '+n+'!';$('nationalNews').textContent='O governo de '+c+' dá as boas-vindas a um novo participante.'};
 function gain(n,label){if(state.xp>=3700)return;state.xp=Math.min(3700,state.xp+n);state.actions++;$('activity').textContent=label+' concluído: +'+n+' XP.';save()}
 $('training').onclick=()=>gain(25,state.career==='military'?'Treinamento':'Capacitação');$('service').onclick=()=>gain(15,'Serviço comunitário');$('work').onclick=()=>gain(20,'Trabalho local');$('study').onclick=()=>gain(20,'Estudo de gestão');
 $('newsBtn').onclick=()=>{$('nationalNews').textContent='Boletim de '+state.country+': a população participa de atividades locais. Os indicadores econômicos exibidos são dados fictícios para testar a interface.'};
 $('mapBtn').onclick=()=>{document.querySelector('#globe').scrollIntoView({behavior:'smooth',block:'center'});$('nationalNews').textContent='Arraste o globo para girar e use a roda do mouse para aproximar.'};
 $('leave').onclick=()=>{state={country:'',name:'',career:'military',xp:0,actions:0};localStorage.removeItem('wd3-save');$('country').value='';$('playerName').value='';$('notice').textContent='Perfil encerrado neste navegador.';render()};
+
+const wdLedgerKey='wd3-country-ledger-v1';
+const wdItems=[
+  {id:'road',name:'Estradas e pontes',price:2_000_000_000,income:90_000_000,desc:'Melhora o transporte e a circulação de mercadorias.'},
+  {id:'school',name:'Escola pública',price:1_200_000_000,income:45_000_000,desc:'Amplia a educação e a formação profissional.'},
+  {id:'hospital',name:'Hospital',price:4_500_000_000,income:35_000_000,desc:'Amplia a capacidade de atendimento de saúde.'},
+  {id:'power',name:'Usina de energia',price:8_000_000_000,income:520_000_000,desc:'Produz energia e movimenta a atividade econômica.'},
+  {id:'farm',name:'Complexo agrícola',price:1_800_000_000,income:210_000_000,desc:'Produz alimentos e matérias-primas.'},
+  {id:'factory',name:'Complexo industrial',price:5_000_000_000,income:650_000_000,desc:'Produz bens e gera atividade econômica.'},
+  {id:'port',name:'Porto comercial',price:6_500_000_000,income:480_000_000,desc:'Facilita importações, exportações e comércio.'},
+  {id:'water',name:'Sistema de água e saneamento',price:2_500_000_000,income:25_000_000,desc:'Amplia o abastecimento e o saneamento.'}
+];
+function readLedgers(){try{return JSON.parse(localStorage.getItem(wdLedgerKey)||'{}')}catch{return {}}}
+function writeLedgers(data){localStorage.setItem(wdLedgerKey,JSON.stringify(data))}
+function ensureCountryLedger(country){
+  const all=readLedgers();
+  if(!all[country]){
+    all[country]={presidentId:state.playerId,presidentName:state.name,treasury:1_000_000_000_000,initialBudget:1_000_000_000_000,spent:0,lastRevenue:0,month:0,buildings:[],log:'Primeiro governo formado. O país recebeu US$ 1 trilhão de orçamento inicial.'};
+    writeLedgers(all);
+  }
+  return all[country];
+}
+function getLedger(){if(!state.country)return null;return ensureCountryLedger(state.country)}
+function money(v){return 'US$ '+(v/1e9).toLocaleString('pt-BR',{maximumFractionDigits:2})+' bi'}
+function renderEconomy(){
+  const root=$('presidentEconomy');if(!root)return;
+  const joined=!!state.country;root.classList.toggle('hidden',!joined);if(!joined)return;
+  const ledger=getLedger();const president=ledger.presidentId===state.playerId;
+  $('presidentStatus').textContent=president?'Você é o primeiro presidente de '+state.country+'. O tesouro nacional começou com US$ 1 trilhão.':'Presidente atual: '+ledger.presidentName+'. Você participa de '+state.country+' como cidadão.';
+  $('wdTreasury').textContent=money(ledger.treasury);
+  $('wdSpent').textContent=money(ledger.spent);
+  $('wdRevenue').textContent=money(ledger.lastRevenue);
+  $('wdPresidentShop').classList.toggle('hidden',!president);
+  $('wdNotPresident').classList.toggle('hidden',president);
+  $('wdEconomyLog').textContent=ledger.log||'O tesouro está pronto para ser administrado.';
+  if(president){
+    $('wdShopItems').innerHTML=wdItems.map(item=>'<div class="stat"><b>'+item.name+'</b><small>'+item.desc+'</small><small>Preço: '+money(item.price)+' • Receita mensal estimada: '+money(item.income)+'</small><button class="btn secondary" style="margin-top:9px" data-wd-buy="'+item.id+'">Comprar / construir</button></div>').join('');
+    $('wdShopItems').querySelectorAll('[data-wd-buy]').forEach(btn=>btn.addEventListener('click',()=>buyNationalAsset(btn.dataset.wdBuy)));
+  }
+}
+function buyNationalAsset(id){
+  const item=wdItems.find(x=>x.id===id);const all=readLedgers();const ledger=all[state.country];
+  if(!item||!ledger||ledger.presidentId!==state.playerId)return;
+  if(ledger.treasury<item.price){ledger.log='Compra não realizada: o tesouro não tem saldo suficiente. O governo precisa arrecadar e desenvolver a economia.';writeLedgers(all);renderEconomy();return}
+  ledger.treasury-=item.price;ledger.spent+=item.price;ledger.buildings.push({id:item.id,name:item.name,monthlyIncome:item.income});
+  ledger.log=item.name+' foi comprado para '+state.country+'. O tesouro pagou '+money(item.price)+'.';
+  writeLedgers(all);renderEconomy();
+}
+$('wdCloseMonth').onclick=()=>{
+  const all=readLedgers();const ledger=all[state.country];if(!ledger||ledger.presidentId!==state.playerId)return;
+  const production=ledger.buildings.reduce((sum,b)=>sum+(b.monthlyIncome||0),0);
+  const taxRevenue=2_000_000_000+ledger.buildings.length*75_000_000;
+  const revenue=production+taxRevenue;
+  ledger.treasury+=revenue;ledger.lastRevenue=revenue;ledger.month+=1;
+  ledger.log='Mês '+ledger.month+' encerrado: '+money(taxRevenue)+' em impostos e '+money(production)+' em produção. Receita total: '+money(revenue)+'.';
+  writeLedgers(all);renderEconomy();
+};
+
 render();
 </script></body></html>
